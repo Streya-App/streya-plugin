@@ -1,0 +1,26 @@
+name: Validate
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm install -g @anthropic-ai/claude-code
+      - name: Validate the marketplace, the plugin and its skills
+        run: claude plugin validate --strict .
+      - name: Plugin manifests carry the same version
+        run: |
+          claude_version=$(jq -r .version .claude-plugin/plugin.json)
+          codex_version=$(jq -r .version .codex-plugin/plugin.json)
+          test "$claude_version" = "$codex_version" || {
+            echo "plugin.json is $claude_version but .codex-plugin/plugin.json is $codex_version"
+            exit 1
+          }
