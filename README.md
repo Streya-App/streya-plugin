@@ -43,6 +43,17 @@ Open **Settings → Connectors → Add custom connector**, name it Streya and pa
 
 [Add Streya to VS Code](https://insiders.vscode.dev/redirect/mcp/install?name=streya&config=%7B%22type%22%3A%22http%22%2C%22url%22%3A%22https%3A//api.streya.app/mcp%22%7D)
 
+### Codex
+
+Add this to `~/.codex/config.toml`:
+
+```toml
+[mcp_servers.streya]
+url = "https://api.streya.app/mcp"
+```
+
+Then run `codex mcp login streya`.
+
 ### ChatGPT
 
 Turn on developer mode in ChatGPT's Connectors settings, create a custom connector and paste the address above.

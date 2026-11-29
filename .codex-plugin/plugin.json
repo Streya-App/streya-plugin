@@ -1,0 +1,36 @@
+{
+  "name": "streya",
+  "version": "1.0.0",
+  "description": "Ask questions about your business data in Streya and get answers from your own semantic layer, read-only and within your Streya access rules.",
+  "author": {
+    "name": "Streya",
+    "url": "https://streya.app"
+  },
+  "homepage": "https://streya.app",
+  "repository": "https://github.com/Streya-App/streya-plugin",
+  "license": "Apache-2.0",
+  "keywords": [
+    "analytics",
+    "business-intelligence",
+    "semantic-layer",
+    "sql",
+    "metrics",
+    "reporting"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Streya",
+    "shortDescription": "Answers about your business from your own data.",
+    "longDescription": "Ask for a number, a trend, a ranking or a comparison about your business. Streya answers from the views and measures your team defined in its semantic layer, shows only the rows your Streya access allows, and never changes data.",
+    "developerName": "Streya",
+    "category": "Productivity",
+    "capabilities": ["Read"],
+    "websiteURL": "https://streya.app",
+    "privacyPolicyURL": "https://streya.app/legal/privacy",
+    "defaultPrompt": "What were our sales by month this year, and which products grew the most?",
+    "brandColor": "#F4C366",
+    "composerIcon": "./assets/icon.png",
+    "logo": "./assets/logo.png"
+  }
+}
