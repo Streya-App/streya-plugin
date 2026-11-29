@@ -1,0 +1,101 @@
+<p align="center"><img src="assets/logo.png" alt="Streya" height="64"></p>
+
+# Streya for AI assistants
+
+Ask Claude, ChatGPT, Cursor or Codex about your business and get answers from your own Streya data. The assistant reads the views and measures your team defined in Streya's semantic layer, sees only the rows your Streya access allows, and never changes data.
+
+This repository is the Streya plugin and the address of the hosted Streya MCP server:
+
+```
+https://api.streya.app/mcp
+```
+
+## Install
+
+You need a Streya account in a workspace where Streya has turned on assistant access. Ask your Streya contact if you are not sure.
+
+### Claude Code
+
+Install the plugin:
+
+```sh
+/plugin marketplace add Streya-App/streya-plugin
+/plugin install streya@streya
+```
+
+Or add the server alone:
+
+```sh
+claude mcp add --transport http streya https://api.streya.app/mcp
+```
+
+Then run `/mcp`, select the Streya server and sign in.
+
+### Claude (web and desktop)
+
+Open **Settings → Connectors → Add custom connector**, name it Streya and paste the address above. Custom connectors need a paid Claude plan. On Team and Enterprise plans an owner adds the connector for the organisation first.
+
+### Cursor
+
+[Add Streya to Cursor](https://cursor.com/en/install-mcp?name=streya&config=eyJ0eXBlIjoiaHR0cCIsInVybCI6Imh0dHBzOi8vYXBpLnN0cmV5YS5hcHAvbWNwIn0=)
+
+### VS Code
+
+[Add Streya to VS Code](https://insiders.vscode.dev/redirect/mcp/install?name=streya&config=%7B%22type%22%3A%22http%22%2C%22url%22%3A%22https%3A//api.streya.app/mcp%22%7D)
+
+### ChatGPT
+
+Turn on developer mode in ChatGPT's Connectors settings, create a custom connector and paste the address above.
+
+### Any other client
+
+Any client that supports Streamable HTTP and OAuth takes this configuration:
+
+```json
+{ "type": "http", "url": "https://api.streya.app/mcp" }
+```
+
+## Sign in
+
+Streya uses OAuth with your own Streya account. There is no API key to create or paste. The first time the assistant calls a Streya tool, your client opens the Streya sign-in page. Sign in, approve access, and return to the chat.
+
+## Tools
+
+The server has five tools:
+
+| Tool                    | Returns                                                          |
+| ----------------------- | ---------------------------------------------------------------- |
+| `list_workspaces`       | Your Streya workspaces and whether each one is open to assistants |
+| `get_workspace_context` | What your team wrote about the business and its metric definitions |
+| `list_views`            | The views you may query, with what each one answers and your access |
+| `get_view_schema`       | One view's measures and dimensions, with their meaning            |
+| `query_data`            | The rows of one read-only SELECT against a view                  |
+
+## Ask it
+
+- "What was revenue by month this year?"
+- "Which ten customers ordered the most last quarter?"
+- "How did we do in October compared with September, and what drove the change?"
+- "What does active customer mean in our data?"
+
+## Security and data
+
+- **Read-only.** Every tool is marked read-only. `query_data` accepts one SELECT statement and refuses anything else before it runs.
+- **Your access, no more.** Every call runs as the signed-in user. Row-level policies in Streya apply to the assistant as they apply in the Streya app. A view you may not read is listed as `denied` and cannot be queried.
+- **Per-workspace switch.** Assistant access is off until Streya turns it on for a workspace.
+- **No stored keys.** Sign-in is OAuth. Streya never asks you for a password or key inside the chat.
+
+Rows the assistant reads are sent to your AI provider as part of the conversation, under that provider's terms. See Streya's [privacy policy](https://streya.app/legal/privacy) and [security page](https://streya.app/legal/security).
+
+## Limits
+
+- The first query of a session can take up to a minute. Later queries usually take under a second.
+- A query returns 50 rows by default. The assistant asks for more, or aggregates, when a result is cut.
+
+## Support
+
+Contact your Streya account manager, or reach the team through [streya.app](https://streya.app).
+
+## License
+
+[Apache-2.0](LICENSE)

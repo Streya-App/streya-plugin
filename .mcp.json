@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "streya": {
+      "type": "http",
+      "url": "https://api.streya.app/mcp"
+    }
+  }
+}

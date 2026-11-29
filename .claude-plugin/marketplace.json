@@ -1,0 +1,31 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "streya",
+  "owner": {
+    "name": "Streya",
+    "url": "https://streya.app"
+  },
+  "metadata": {
+    "description": "Ask questions about your business data in Streya and get answers from your own semantic layer, read-only and within your Streya access rules.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "streya",
+      "source": "./",
+      "description": "Ask questions about your business data in Streya and get answers from your own semantic layer, read-only and within your Streya access rules.",
+      "homepage": "https://streya.app",
+      "category": "productivity",
+      "keywords": [
+        "analytics",
+        "business-intelligence",
+        "semantic-layer",
+        "sql",
+        "metrics",
+        "reporting",
+        "mcp"
+      ],
+      "license": "Apache-2.0"
+    }
+  ]
+}
