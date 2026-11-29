@@ -61,12 +61,14 @@ Streya uses OAuth with your own Streya account. There is no API key to create or
 
 ## What is in the plugin
 
-Two skills and one MCP server:
+Four skills and one MCP server:
 
 | Skill                      | For                                                          |
 | -------------------------- | ------------------------------------------------------------ |
 | `getting-started`          | Connect, sign in, choose a workspace, see what you can ask   |
 | `explore-data`             | Find what data exists and what a metric means                |
+| `answer-business-question` | Get one number, trend, ranking or comparison                 |
+| `business-review`          | Compare two periods and explain what drove the change        |
 
 The skills carry the workflow. The server's own instructions and tool descriptions carry the query rules.
 
