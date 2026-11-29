@@ -16,14 +16,14 @@ You need a Streya account in a workspace where Streya has turned on assistant ac
 
 ### Claude Code
 
-Install the plugin:
+Install the plugin, which adds the server and the skills:
 
 ```sh
 /plugin marketplace add Streya-App/streya-plugin
 /plugin install streya@streya
 ```
 
-Or add the server alone:
+Or add the server alone, without the skills:
 
 ```sh
 claude mcp add --transport http streya https://api.streya.app/mcp
@@ -59,7 +59,16 @@ Any client that supports Streamable HTTP and OAuth takes this configuration:
 
 Streya uses OAuth with your own Streya account. There is no API key to create or paste. The first time the assistant calls a Streya tool, your client opens the Streya sign-in page. Sign in, approve access, and return to the chat.
 
-## Tools
+## What is in the plugin
+
+Two skills and one MCP server:
+
+| Skill                      | For                                                          |
+| -------------------------- | ------------------------------------------------------------ |
+| `getting-started`          | Connect, sign in, choose a workspace, see what you can ask   |
+| `explore-data`             | Find what data exists and what a metric means                |
+
+The skills carry the workflow. The server's own instructions and tool descriptions carry the query rules.
 
 The server has five tools:
 
