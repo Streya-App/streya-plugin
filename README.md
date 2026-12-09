@@ -19,7 +19,7 @@ You need two things, and Streya sets up both:
 
 Ask your Streya contact if you are not sure.
 
-The steps below are tested with Claude (web, desktop and Claude Code). The steps for Cursor, VS Code, Codex and ChatGPT follow each vendor's documentation and are not verified yet.
+The steps below are tested with Claude (web, desktop and Claude Code) and with ChatGPT's custom MCP server form. The steps for Cursor, VS Code and Codex follow each vendor's documentation and are not verified yet.
 
 ### Claude Code
 
@@ -63,7 +63,7 @@ Then run `codex mcp login streya`.
 
 ### ChatGPT
 
-Turn on developer mode in ChatGPT's Connectors settings, create a custom connector and paste the address above.
+In ChatGPT's plugin settings, choose "Add custom MCP server". This is the form with a Server URL and an Authentication choice, not the one that asks for a bearer token variable. Paste the address above, keep Authentication on OAuth and leave the registration method as it is. ChatGPT then opens the Streya sign-in page.
 
 ### Any other client
 
@@ -127,6 +127,8 @@ Rows the assistant reads are sent to your AI provider as part of the conversatio
 ## Support
 
 Contact your Streya account manager, or reach the team through [streya.app](https://streya.app).
+
+If a figure looks wrong, ask the assistant for the `query_id` of the query behind it and send that with your question. Every query result carries one, along with the workspace it ran in, and Streya can trace it.
 
 ## License
 

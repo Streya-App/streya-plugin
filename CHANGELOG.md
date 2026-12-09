@@ -6,7 +6,8 @@ All notable changes to the Streya plugin. Versions follow [Semantic Versioning](
 
 - README: access needs a grant by name on the workspace, not only an organisation role.
 - README: limits match the server (50-second query time, two queries at a time, 2,000 rows, 60 calls a minute).
-- README: says which clients the install steps are tested with.
+- README: says which clients the install steps are tested with, now including ChatGPT, with the steps for its custom MCP server form.
+- README and `answer-business-question`: a doubted figure is raised with the `query_id` its query result carries.
 
 ## 1.0.0
 
