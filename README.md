@@ -1,5 +1,3 @@
-<p align="center"><img src=".claude-plugin/icon.png" alt="Streya" height="64"></p>
-
 # Streya for AI assistants
 
 Ask Claude, ChatGPT, Cursor or Codex about your business and get answers from your own Streya data. The assistant reads the views and measures your team defined in Streya's semantic layer, sees only the rows your Streya access allows, and never changes data.

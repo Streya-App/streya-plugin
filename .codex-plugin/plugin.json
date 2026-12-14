@@ -1,6 +1,6 @@
 {
   "name": "streya",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "description": "Ask questions about your business data in Streya and get answers from your own semantic layer, read-only and within your Streya access rules.",
   "author": {
     "name": "Streya",
@@ -29,8 +29,6 @@
     "websiteURL": "https://streya.app",
     "privacyPolicyURL": "https://streya.app/legal/privacy",
     "defaultPrompt": "What were our sales by month this year, and which products grew the most?",
-    "brandColor": "#F4C366",
-    "composerIcon": "./.claude-plugin/icon.png",
-    "logo": "./.claude-plugin/icon.png"
+    "brandColor": "#F4C366"
   }
 }
