@@ -8,7 +8,7 @@ All notable changes to the Streya plugin. Versions follow [Semantic Versioning](
 - README: limits match the server (50-second query time, two queries at a time, 2,000 rows, 60 calls a minute).
 - README: says which clients the install steps are tested with, now including ChatGPT, with the steps for its custom MCP server form.
 - README: a link that opens Claude's custom connector form with the Streya address filled in.
-- `plugin.json`: `documentationUrl` for the Claude directory listing, and the icon moved to `.claude-plugin/icon.png` where the directory expects it.
+- `plugin.json`: `documentationUrl` for the Claude directory listing, and the icon moved into the manifest folder, where the directory expects it.
 - README and `answer-business-question`: a doubted figure is raised with the `query_id` its query result carries.
 
 ## 1.0.0
