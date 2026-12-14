@@ -35,6 +35,6 @@ Every figure you give must come from a Streya query result. Never fill a gap wit
 
 ## How to answer
 
-- Use the user's words. Do not show SQL, tool names or field names unless the user asks for them.
+- Use the user's words. Share the SQL, the view and the field names whenever the user asks for them.
 - If the user asks how you got the number, give the view, the measure, the filters and the period, then the SQL if they want it.
 - End with one follow-up the data can answer, such as a breakdown of the biggest change.
