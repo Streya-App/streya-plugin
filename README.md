@@ -40,7 +40,9 @@ Then run `/mcp`, select the Streya server and sign in.
 
 ### Claude (web and desktop)
 
-Open **Settings → Connectors → Add custom connector**, name it Streya and paste the address above. Custom connectors need a paid Claude plan. On Team and Enterprise plans an owner adds the connector for the organisation first.
+[Add Streya to Claude](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Streya&connectorUrl=https%3A%2F%2Fapi.streya.app%2Fmcp)
+
+Or open **Settings → Connectors → Add custom connector**, name it Streya and paste the address above. The Free plan allows one custom connector. On Team and Enterprise plans an owner adds the connector for the organisation first.
 
 ### Cursor
 
