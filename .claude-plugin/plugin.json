@@ -12,7 +12,8 @@
   "repository": "https://github.com/Streya-App/streya-plugin",
   "license": "Apache-2.0",
   "privacyPolicyUrl": "https://streya.app/legal/privacy",
-  "icon": "./assets/icon.png",
+  "documentationUrl": "https://github.com/Streya-App/streya-plugin#readme",
+  "icon": "./.claude-plugin/icon.png",
   "keywords": [
     "analytics",
     "business-intelligence",

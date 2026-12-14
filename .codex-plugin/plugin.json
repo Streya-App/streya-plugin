@@ -30,7 +30,7 @@
     "privacyPolicyURL": "https://streya.app/legal/privacy",
     "defaultPrompt": "What were our sales by month this year, and which products grew the most?",
     "brandColor": "#F4C366",
-    "composerIcon": "./assets/icon.png",
+    "composerIcon": "./.claude-plugin/icon.png",
     "logo": "./assets/logo.png"
   }
 }
