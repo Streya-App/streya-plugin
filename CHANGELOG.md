@@ -2,6 +2,10 @@
 
 All notable changes to the Streya plugin. Versions follow [Semantic Versioning](https://semver.org). Bump `version` in `.claude-plugin/plugin.json` and `.codex-plugin/plugin.json` with every published change, or installed copies keep the old one.
 
+## 1.0.3
+
+- The plugin carries one image, its icon, where the Claude directory expects it. Codex and the README use the same icon.
+
 ## 1.0.2
 
 - Skills: the assistant shares the SQL, views and fields behind an answer whenever the user asks, and no longer avoids technical terms.

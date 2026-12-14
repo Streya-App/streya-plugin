@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/logo.png" alt="Streya" height="64"></p>
+<p align="center"><img src=".claude-plugin/icon.png" alt="Streya" height="64"></p>
 
 # Streya for AI assistants
 
