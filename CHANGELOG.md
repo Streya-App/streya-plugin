@@ -2,6 +2,10 @@
 
 All notable changes to the Streya plugin. Versions follow [Semantic Versioning](https://semver.org). Bump `version` in `.claude-plugin/plugin.json` and `.codex-plugin/plugin.json` with every published change, or installed copies keep the old one.
 
+## 1.0.4
+
+- The plugin carries no image files. The Claude directory listing keeps the icon it imported when the plugin was submitted.
+
 ## 1.0.3
 
 - The plugin carries one image, its icon, where the Claude directory expects it. Codex and the README use the same icon.
