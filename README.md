@@ -126,6 +126,17 @@ Rows the assistant reads are sent to your AI provider as part of the conversatio
 - A query returns at most 2,000 rows, and a large result is cut to fit the conversation. The result says when it was cut and why, and the assistant then aggregates, filters or pages.
 - An assistant can make 60 tool calls a minute per user.
 
+## Troubleshooting
+
+| What you see | What to do |
+| --- | --- |
+| The sign-in page does not open | Remove the Streya connector, add it again with the exact address above, and connect. In Claude Code, run `/mcp` and select Streya. |
+| "No workspace is enabled" or a `FORBIDDEN` message | Assistant access is off for your workspace, or your access comes only from an organisation role. Ask your Streya contact to turn it on and to grant you access by name. |
+| A view is listed as `denied` | Your Streya access does not cover that view. Ask a workspace admin. |
+| `BUSY` or `RATE_LIMITED` | Too many queries at once, or more than 60 calls in a minute. Wait a minute and ask again. |
+| `TIMEOUT` | The query ran past 50 seconds. Ask for a shorter period or a summary. The first query of a session is the slowest. |
+| A result says it was cut | Ask the assistant to aggregate, filter or page. |
+
 ## Support
 
 Contact your Streya account manager, or reach the team through [streya.app](https://streya.app).

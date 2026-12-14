@@ -43,5 +43,5 @@ Rules for the numbers:
 ## How to answer
 
 - Write for a manager who reads the first three lines. Put the findings there.
-- Do not show SQL, tool names or field names unless the user asks.
+- Write in business words. Share the SQL, the views and the field names whenever the user asks.
 - End with one next question the data can answer.
