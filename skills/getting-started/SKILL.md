@@ -30,11 +30,9 @@ If a view is `denied`, leave it out of the examples. If one is `scoped`, say onc
 
 ## Sign in
 
-Streya signs the user in with their own Streya account through OAuth. There is no API key to paste.
+Streya signs the user in with their own Streya account through OAuth.
 
-- Claude Code: run `/mcp`, select the Streya server, and finish the sign-in in the browser.
-- Codex: run `codex mcp login streya`.
-- Claude, ChatGPT, Cursor or another app: call any Streya tool. The app opens the Streya sign-in page. The user signs in and comes back to the chat.
+The first time the app connects to Streya or calls a Streya tool, it opens the Streya sign-in page. The user signs in and comes back to the chat. If no page opens, the user signs in from the app's list of connected MCP servers.
 
 ## Choose the skill for the job
 

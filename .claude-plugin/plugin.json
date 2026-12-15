@@ -1,8 +1,7 @@
 {
-  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
   "name": "streya",
   "displayName": "Streya",
-  "version": "1.0.4",
+  "version": "1.0.5",
   "description": "Ask questions about your business data in Streya and get answers from your own semantic layer, read-only and within your Streya access rules.",
   "author": {
     "name": "Streya",
@@ -21,6 +20,5 @@
     "metrics",
     "reporting"
   ],
-  "skills": "./skills/",
-  "mcpServers": "./.mcp.json"
+  "skills": "./skills/"
 }
