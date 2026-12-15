@@ -1,6 +1,11 @@
 # Changelog
 
-All notable changes to the Streya plugin. Versions follow [Semantic Versioning](https://semver.org). Bump `version` in `.claude-plugin/plugin.json` and `.codex-plugin/plugin.json` with every published change, or installed copies keep the old one.
+All notable changes to the Streya plugin. Versions follow [Semantic Versioning](https://semver.org). Bump the version in both plugin manifests with every published change, or existing copies keep the old one.
+
+## 1.0.5
+
+- The README connects through links only. The manifests no longer name the MCP server file, and the repository has no CI workflow.
+- `getting-started`: sign-in described without app commands.
 
 ## 1.0.4
 
@@ -19,7 +24,7 @@ All notable changes to the Streya plugin. Versions follow [Semantic Versioning](
 
 - README: access needs a grant by name on the workspace, not only an organisation role.
 - README: limits match the server (50-second query time, two queries at a time, 2,000 rows, 60 calls a minute).
-- README: says which clients the install steps are tested with, now including ChatGPT, with the steps for its custom MCP server form.
+- README: says which clients the connection steps are tested with, now including ChatGPT.
 - README: a link that opens Claude's custom connector form with the Streya address filled in.
 - `plugin.json`: `documentationUrl` for the Claude directory listing.
 - README and `answer-business-question`: a doubted figure is raised with the `query_id` its query result carries.
@@ -29,4 +34,4 @@ All notable changes to the Streya plugin. Versions follow [Semantic Versioning](
 - Claude Code plugin and marketplace for the hosted Streya MCP server.
 - Skills: `getting-started`, `explore-data`, `answer-business-question`, `business-review`.
 - Codex plugin manifest.
-- Install steps for Claude Code, Claude, Cursor, VS Code, Codex and ChatGPT.
+- Connection steps for Claude, Cursor, VS Code, Codex and ChatGPT.

@@ -8,7 +8,7 @@ This repository is the Streya plugin and the address of the hosted Streya MCP se
 https://api.streya.app/mcp
 ```
 
-## Install
+## Connect
 
 You need two things, and Streya sets up both:
 
@@ -17,65 +17,14 @@ You need two things, and Streya sets up both:
 
 Ask your Streya contact if you are not sure.
 
-The steps below are tested with Claude (web, desktop and Claude Code) and with ChatGPT's custom MCP server form. The steps for Cursor, VS Code and Codex follow each vendor's documentation and are not verified yet.
-
-### Claude Code
-
-Install the plugin, which adds the server and the skills:
-
-```sh
-/plugin marketplace add Streya-App/streya-plugin
-/plugin install streya@streya
-```
-
-Or add the server alone, without the skills:
-
-```sh
-claude mcp add --transport http streya https://api.streya.app/mcp
-```
-
-Then run `/mcp`, select the Streya server and sign in.
-
-### Claude (web and desktop)
-
-[Add Streya to Claude](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Streya&connectorUrl=https%3A%2F%2Fapi.streya.app%2Fmcp)
-
-Or open **Settings → Connectors → Add custom connector**, name it Streya and paste the address above. The Free plan allows one custom connector. On Team and Enterprise plans an owner adds the connector for the organisation first.
-
-### Cursor
-
-[Add Streya to Cursor](https://cursor.com/en/install-mcp?name=streya&config=eyJ0eXBlIjoiaHR0cCIsInVybCI6Imh0dHBzOi8vYXBpLnN0cmV5YS5hcHAvbWNwIn0=)
-
-### VS Code
-
-[Add Streya to VS Code](https://insiders.vscode.dev/redirect/mcp/install?name=streya&config=%7B%22type%22%3A%22http%22%2C%22url%22%3A%22https%3A//api.streya.app/mcp%22%7D)
-
-### Codex
-
-Add this to `~/.codex/config.toml`:
-
-```toml
-[mcp_servers.streya]
-url = "https://api.streya.app/mcp"
-```
-
-Then run `codex mcp login streya`.
-
-### ChatGPT
-
-In ChatGPT's plugin settings, choose "Add custom MCP server". This is the form with a Server URL and an Authentication choice, not the one that asks for a bearer token variable. Paste the address above, keep Authentication on OAuth and leave the registration method as it is. ChatGPT then opens the Streya sign-in page.
-
-### Any other client
-
-Any client that supports Streamable HTTP and OAuth takes this configuration:
-
-```json
-{ "type": "http", "url": "https://api.streya.app/mcp" }
-```
+- **Claude** (web, desktop and Claude Code): [Add Streya to Claude](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Streya&connectorUrl=https%3A%2F%2Fapi.streya.app%2Fmcp). On Team and Enterprise plans an owner adds the connector for the organisation first.
+- **Cursor**: [Add Streya to Cursor](https://cursor.com/en/install-mcp?name=streya&config=eyJ0eXBlIjoiaHR0cCIsInVybCI6Imh0dHBzOi8vYXBpLnN0cmV5YS5hcHAvbWNwIn0=)
+- **VS Code**: [Add Streya to VS Code](https://insiders.vscode.dev/redirect/mcp/install?name=streya&config=%7B%22type%22%3A%22http%22%2C%22url%22%3A%22https%3A//api.streya.app/mcp%22%7D)
+- **ChatGPT, Codex and other apps**: add a custom MCP server with the address above and OAuth sign-in.
 
 ## Sign in
 
-Streya uses OAuth with your own Streya account. There is no API key to create or paste. The first time the assistant calls a Streya tool, your client opens the Streya sign-in page. Sign in, approve access, and return to the chat.
+Streya uses OAuth with your own Streya account. The first time the assistant calls a Streya tool, your client opens the Streya sign-in page. Sign in, approve access, and return to the chat.
 
 ## What is in the plugin
 
@@ -112,7 +61,7 @@ The server has five tools:
 - **Read-only.** Every tool is marked read-only. `query_data` accepts one SELECT statement and refuses anything else before it runs.
 - **Your access, no more.** Every call runs as the signed-in user. Row-level policies in Streya apply to the assistant as they apply in the Streya app. A view you may not read is listed as `denied` and cannot be queried.
 - **Per-workspace switch.** Assistant access is off until Streya turns it on for a workspace.
-- **No stored keys.** Sign-in is OAuth. Streya never asks you for a password or key inside the chat.
+- **OAuth sign-in.** Streya never asks for a password inside the chat.
 
 Rows the assistant reads are sent to your AI provider as part of the conversation, under that provider's terms. See Streya's [privacy policy](https://streya.app/legal/privacy) and [security page](https://streya.app/legal/security).
 
@@ -128,7 +77,7 @@ Rows the assistant reads are sent to your AI provider as part of the conversatio
 
 | What you see | What to do |
 | --- | --- |
-| The sign-in page does not open | Remove the Streya connector, add it again with the exact address above, and connect. In Claude Code, run `/mcp` and select Streya. |
+| The sign-in page does not open | Remove the Streya connector, add it again with the exact address above, and connect. |
 | "No workspace is enabled" or a `FORBIDDEN` message | Assistant access is off for your workspace, or your access comes only from an organisation role. Ask your Streya contact to turn it on and to grant you access by name. |
 | A view is listed as `denied` | Your Streya access does not cover that view. Ask a workspace admin. |
 | `BUSY` or `RATE_LIMITED` | Too many queries at once, or more than 60 calls in a minute. Wait a minute and ask again. |
